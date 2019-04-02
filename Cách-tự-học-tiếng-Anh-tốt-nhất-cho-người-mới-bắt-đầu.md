@@ -1,0 +1,2 @@
+Hiện nay **tiếng Anh** có một tầm quan trọng nhất định trong việc tìm kiếm mở rộng cơ hội việc làm cho mỗi người. Tuy nhiên không phải ai cũng có thời gian để đi học tại các trung tâm tiếng Anh, đừng lo dưới đây là những cách tự học tiếng Anh tốt nhất mà [Vui Học Ngoại Ngữ](https://vuihocngoaingu.com/) tổng hợp dành cho bạn khi rảnh rỗi.
+* Xem chi tiết tại: [Cách tự học tiếng Anh tốt nhất cho người mới bắt đầu](https://vuihocngoaingu.com/cach-tu%CC%A3-ho%CC%A3c-tieng-anh-tot-nhat-cho-nguoi-moi-bat-dau/)
